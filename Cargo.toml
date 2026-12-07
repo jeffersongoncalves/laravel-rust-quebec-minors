@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-quebec-minors"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Quebec Law 25 minors for Laravel for Rust: age assurance that expires, parental consent under 14 (ss. 4.1 and 14), verified guardian links, profiling off for minors (s. 8.1), adult-only middleware"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-minors"
+keywords = ["laravel", "quebec", "minors", "age-verification", "parental-consent"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
