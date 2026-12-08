@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-quebec-minors](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-quebec-minors = "0.1"
+jeffersongoncalves-laravel-rust-quebec-minors = "0.1"
 ```
 
 ```rust
