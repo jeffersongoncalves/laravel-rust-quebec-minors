@@ -10,7 +10,7 @@ keywords = ["laravel", "quebec", "minors", "age-verification", "parental-consent
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
 serde_json = "1"
 
 [dev-dependencies]
